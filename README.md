@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://ravzi.eu/en/"><img src="assets/ravzi-wordmark.webp" alt="RAVZI" width="420"></a>
+<a href="https://ravzi.eu/en/"><img src="RAVZI_%20Elegantn%C3%AD%20softwarov%C3%A1%20%C5%99e%C5%A1en%C3%AD.png" alt="RAVZI — Software Solutions: Costing, Quotes, Inventory, Production" width="100%"></a>
 
 # RAVZI
 
